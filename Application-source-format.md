@@ -16,7 +16,28 @@ root
 --> --> tabs (only one tab is defined.  tab[0] holds the gui)
 --> --> --> tab[0]
 --> --> --> --> window (this is the main search window)
-
-
 </pre>
 
+<pre>
+eleements
+self :: window (full screen window)
+topview :: view (40 pixel header)
+mainview :: view (where all the scrolling happens)
+mainview2 :: view
+mainviewL :: view (filter comes in from left)
+mainviewR :: view (filter comes in from right)
+tabL :: table (in the left mainview)
+tabR :: table (in the right mainview)
+
+subviewWrapperR :: scrollview (in mainview R - a scrollign window to hold the filter)
+subviewR :: view  (within subviewWrapperR)
+
+
+functions
+setPage
+getpage
+add_spinner
+refreshleftlist
+refreshleftlist2
+
+</pre>
