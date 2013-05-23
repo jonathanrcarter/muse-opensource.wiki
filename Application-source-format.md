@@ -31,6 +31,12 @@ tabR :: table (in the right mainview)
 
 subviewWrapperR :: scrollview (in mainview R - a scrollign window to hold the filter)
 subviewR :: view  (within subviewWrapperR)
+bb1 :: tabbedBar
+bb1help :: buttonbar
+bbb1 :: button
+topbar :: toolbar
+search :: textfield
+
 
 
 functions
@@ -39,5 +45,32 @@ getpage
 add_spinner
 refreshleftlist
 refreshleftlist2
+mainviewR_close
+mainviewR_open
+addSearchTerm
+tabRclickHandler
+tabRclick
+breadcrum_description
+refreshplaces
+refreshplaces2
+click
+bbselect_help
+bbselect
+search2
+callsearchfromotherplace
+redisplaySearchSetup
+working
+done
+redisplaySearch2
+redisplayPersonal2
+displayhelp
+close_displaySearchForce
+displaySearchForce
+addFeaturedArticles
+show_correct_navigation_arrows
+hide_correct_navigation_arrows
+navigation_arrow_right
+navigation_arrow_left
+
 
 </pre>
