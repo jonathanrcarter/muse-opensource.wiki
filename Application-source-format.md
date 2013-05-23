@@ -18,6 +18,7 @@ root
 --> --> --> --> window (this is the main search window)
 </pre>
 
+<h2>Search Window </h2>
 <pre>
 eleements
 self :: window (full screen window)
