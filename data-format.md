@@ -418,3 +418,7 @@ The above item is based on the europeana original as follows :
 }
 
 </pre>
+
+Mapping of the pages to the data
+
+![](images/examples-incorrect/delay-turnaround-2.png)
