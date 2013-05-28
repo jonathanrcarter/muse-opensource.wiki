@@ -18,6 +18,8 @@ root
 --> --> --> --> window (this is the main search window)
 </pre>
 
+![](images/app layout - main structure.jpg)
+
 <h2>Search Window </h2>
 <pre>
 eleements
