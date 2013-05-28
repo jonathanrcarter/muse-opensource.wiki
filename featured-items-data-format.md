@@ -5,6 +5,7 @@ The file format is an array of objects with the following data elements
 
 A screenshot of its application is as follows.
 
+![](images/screenshots and data explanation - the item page - features searches.jpg)
 
 The go live configuration file for europeana is shown here
 <pre>
