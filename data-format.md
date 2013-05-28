@@ -421,4 +421,4 @@ The above item is based on the europeana original as follows :
 
 Mapping of the pages to the data
 
-![](images/screenshots and data explanation - the item page (twitter fields).jpg)
+![](images/screenshots and data explanation - the item page \(twitter fields\).jpg)
