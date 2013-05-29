@@ -8,7 +8,7 @@ There is also a database structure used to store user generated content and feed
 
 The documentaion consists of the following
 
-<pre>
+
   <ul>
     <li>
       <strong><a href="/jonathanrcarter/muse-opensource/wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong>
@@ -35,5 +35,4 @@ The documentaion consists of the following
       <strong><a href="/jonathanrcarter/muse-opensource/wiki/Server-side-php-script">Server side php script</a></strong>
     </li>
   </ul>
-  </div>
-</pre>
+
