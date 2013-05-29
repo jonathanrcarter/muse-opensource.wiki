@@ -49,4 +49,4 @@ SearchWindow.js :: search2()
 	Titanium.App.fireEvent("redisplay-search",{xfrom : 'search2'});
 
 </pre>
-[App search screen page](wiki/App searchscreen)
+[App search screen page](App searchscreen)
