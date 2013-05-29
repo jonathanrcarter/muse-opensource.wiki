@@ -21,4 +21,14 @@ The script can be found in the app source code under _source/serverscripts.  In 
 
 ?action=get-featured
 
+?action=json-addlink
+
+	Parameters
+	==========
+	$a = $_GET['a'];
+	$b = $_GET['b'];
+	$type = $_GET['type'];
+	$comment = $_GET['comment'];
+	
+
 </pre>
