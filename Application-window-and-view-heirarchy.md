@@ -1,4 +1,3 @@
-![](images/app layout - main structure.jpg)
 ![](images/app structure - homepage.jpg)
 ![](images/app structure - item display - connect.jpg)
 ![](images/app structure - item display.jpg)
