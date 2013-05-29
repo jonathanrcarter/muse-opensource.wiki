@@ -44,9 +44,8 @@ SearchWindow.js :: search2()
 	require("/helpers/LocalStorage").setString("perpage",e.data.perpage);
 	require("/helpers/LocalStorage").setString("search-message",e.data.status_msg);
 
-- calls the function to redisplay the search screen using this data.  See the search screen documentation for details of this function
+- calls the function to redisplay the search screen using this data.  See the [](App searchscreen) search screen documentation for details of this function
 
 	Titanium.App.fireEvent("redisplay-search",{xfrom : 'search2'});
 
 </pre>
-
