@@ -20,6 +20,11 @@ root
 
 ![](images/app layout - main structure.jpg)
 
+![](images/app layout - main structure.jpg)
+![](images/app structure - homepage.jpg)
+![](images/app structure - item display - connect.jpg)
+![](images/app structure - item display.jpg)
+![](images/app structure - search results.jpg)
 
 <h2>Search Window </h2>
 <pre>
