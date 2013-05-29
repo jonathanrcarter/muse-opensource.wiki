@@ -10,28 +10,17 @@ The documentaion consists of the following
 
 
 <h2>Introduction to the app</h2>
-<ul><li><strong><a href="wiki/Application-architecture">Application architecture</a></strong></li></ul>
+<ul>
+<li><strong><a href="wiki/Application-architecture">Application architecture</a></strong></li>
+<li><strong><a href="wiki/JSON-data-format-used-to-drive-the-app-content">JSON data format used to drive the app content</a></strong></li>
+</ul>
 
 <h2>The server side script</h2>
-<h2>The source code of the app</h2>
+<ul><li><strong><a href="wiki/Server-side-php-script">Server side php script</a></strong></li></ul>
 
-  <ul>
-    <li>
-      <strong><a href="wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong>
-    </li>
-    <li>
-      <strong><a href="wiki/App-homepage">App homepage</a></strong>
-    </li>
-    <li>
-      <strong><a href="wiki/App-item-display-screen">App item display screen</a></strong>
-    </li>
-    <li>
-      <strong><a href="App-searchscreen">App searchscreen</a></strong>
-    </li>
-    <li>
-      <strong><a href="wiki/JSON-data-format-used-to-drive-the-app-content">JSON data format used to drive the app content</a></strong>
-    </li>
-    <li>
-      <strong><a href="wiki/Server-side-php-script">Server side php script</a></strong>
-    </li>
-  </ul>
+<h2>The source code of the app</h2>
+<ul>
+<li><strong><a href="wiki/App-homepage">App homepage</a></strong></li>
+<li><strong><a href="wiki/App-item-display-screen">App item display screen</a></strong></li>
+<li><strong><a href="wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong></li>
+<li><strong><a href="App-searchscreen">App searchscreen</a></strong></li>
