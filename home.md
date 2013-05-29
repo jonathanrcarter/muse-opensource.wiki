@@ -1,4 +1,5 @@
-#MUSE open source homepage
+
+#MUSE open source / Europeana Fork
 
 This is the documentaton WIKI for the the Muse (Museum in your pocket) Open Source iPAD APP as tailored for Europeana to make the Europeana Open Culture APP which is available in the Apple APP store
 
