@@ -20,8 +20,6 @@ root
 
 ![](images/app layout - main structure.jpg)
 
-![](images/screenshots and data explanation - the item page - features searches.jpg)
-
 
 <h2>Search Window </h2>
 <pre>
