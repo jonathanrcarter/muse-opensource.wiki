@@ -2,10 +2,9 @@ Welcome to the muse-platform wiki!
 
 
 * [Data Format](wiki/data-format)
-* [Application Source](wiki/Application-source-format)
-* [Application Source](Application source format)
-* [Application Source](Application window and view heirarchy)
-* [Application Source](data format)
-* [Application Source](featured items data format)
-* [Application Source](Home)
-* [Application Source](Mapping of the data on to the APP screens)
+* [Source code](wiki/Application-source-format)
+* [Application source format](Application source format)
+* [Application window and view heirarchy](Application window and view heirarchy)
+* [data format](data format)
+* [featured items data format](featured items data format)
+* [Mapping of the data on to the APP screens](Mapping of the data on to the APP screens)
