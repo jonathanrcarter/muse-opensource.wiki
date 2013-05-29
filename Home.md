@@ -14,25 +14,22 @@ The documentaion consists of the following
       <strong><a href="/jonathanrcarter/muse-opensource/wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong>
     </li>
     <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki/App-homepage">App homepage</a></strong>
+      <strong><a href="App-homepage">App homepage</a></strong>
     </li>
     <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki/App-item-display-screen">App item display screen</a></strong>
+      <strong><a href="App-item-display-screen">App item display screen</a></strong>
     </li>
     <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki/App-searchscreen">App searchscreen</a></strong>
+      <strong><a href="App-searchscreen">App searchscreen</a></strong>
     </li>
     <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki/Application-architecture">Application architecture</a></strong>
+      <strong><a href="Application-architecture">Application architecture</a></strong>
     </li>
     <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki">Home</a></strong>
+      <strong><a href="JSON-data-format-used-to-drive-the-app-content">JSON data format used to drive the app content</a></strong>
     </li>
     <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki/JSON-data-format-used-to-drive-the-app-content">JSON data format used to drive the app content</a></strong>
-    </li>
-    <li>
-      <strong><a href="/jonathanrcarter/muse-opensource/wiki/Server-side-php-script">Server side php script</a></strong>
+      <strong><a href="Server-side-php-script">Server side php script</a></strong>
     </li>
   </ul>
 
