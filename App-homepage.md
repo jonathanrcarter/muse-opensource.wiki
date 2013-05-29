@@ -50,3 +50,4 @@ SearchWindow.js :: search2()
 
 </pre>
 [App search screen page](App searchscreen)
+
