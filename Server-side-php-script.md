@@ -4,6 +4,21 @@ The script can be found in the app source code under _source/serverscripts.  In 
 
 <pre>
 ?action=json-srch
+
+	Parameters
+	==========
+	$srch = $_GET['srch'];
+	$typ = $_GET['type'];
+	$start = $_GET['start'];
+	$page = $_GET['page'];
+	$query = $_GET['query'];
+
 ?action=json-get
+
+	Parameters
+	==========
+	$identifier = $_GET['identifier'];
+
 ?action=get-featured
+
 </pre>
