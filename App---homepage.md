@@ -2,4 +2,4 @@
 
 The application homepage is created with the function
 
-`asfafaf`
+`SearchWindow.js :: displaySearchForce()` which is setup on the applicition lisener `asfasdfsadf`
