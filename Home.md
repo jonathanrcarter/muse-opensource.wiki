@@ -22,5 +22,7 @@ The documentaion consists of the following
 <ul>
 <li><strong><a href="wiki/App-homepage">App homepage</a></strong></li>
 <li><strong><a href="wiki/App-item-display-screen">App item display screen</a></strong></li>
-<li><strong><a href="wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong></li>
 <li><strong><a href="App-searchscreen">App searchscreen</a></strong></li>
+<li><strong><a href="wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong></li>
+</ul>
+
