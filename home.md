@@ -27,5 +27,4 @@ The documentaion consists of the following
 
 ##Using the code
 * [Instructions to use this code yourself](wiki/Instructions to use this code yourself)
-##To use the code
 
