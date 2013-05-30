@@ -23,7 +23,6 @@ The documentaion consists of the following
 * [App homepage] (wiki/App-homepage)
 * [App item display screen] (wiki/App-item-display-screen)
 * [App searchscreen] (wiki/App-searchscreen)
-* [App featured items (on the homepage)] (wiki/App-featured-items-%28on-the-homepage%29)
 
 ##Using the code
 * [Instructions to use this code yourself](wiki/Instructions to use this code yourself)
