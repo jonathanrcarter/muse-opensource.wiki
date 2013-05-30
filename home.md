@@ -12,7 +12,8 @@ The Muse Open Source Application code was programmed by Glimworm IT BV and is av
 
 The documentaion consists of the following
 
-* [wiki/Server-side-php-script](wiki/Server-side-php-script)
+##The server side script
+* [Server-side-php-script](wiki/Server-side-php-script)
 
 <h2>Introduction to the app</h2>
 <ul>
