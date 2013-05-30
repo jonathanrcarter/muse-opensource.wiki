@@ -25,17 +25,4 @@ The documentaion consists of the following
 * [App searchscreen] (wiki/App-searchscreen)
 * [App featured items (on the homepage)] (wiki/App-featured-items-%28on-the-homepage%29)
 
-##
-* [] ()
-* [] ()
-* [] ()
-
-
-
-<h2>The source code of the app</h2>
-<ul>
-<li><strong><a href="wiki/App-homepage">App homepage</a></strong></li>
-<li><strong><a href="wiki/App-item-display-screen">App item display screen</a></strong></li>
-<li><strong><a href="wiki/App-searchscreen">App searchscreen</a></strong></li>
-<li><strong><a href="wiki/App-featured-items-(on-the-homepage)">App featured items (on the homepage)</a></strong></li>
-</ul>
+##To use the code
