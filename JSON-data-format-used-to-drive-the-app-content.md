@@ -2,7 +2,10 @@ muse-platform
 =============
 The data format that has to be returned for the search screen to work is a json array in the format
 
+The application of the data to the screens is incuded in the documentation about each of the application screens in this wiki
 <pre>
+RESULTS FOR A SEARCH
+====================
 
 {
 items = [
@@ -42,6 +45,10 @@ items = [
 
 
 <pre>
+
+RESULTS FOR A N INDIVIDUAL ITEM
+===============================
+
 {
     description = "";
     enclosure = "http://europeanastatic.eu/api/image?uri=http%3A%2F%2Fdata.rbge.org.uk%2Fimages%2F502555%2F-1&size=LARGE&type=IMAGE";
