@@ -11,9 +11,16 @@ There is also a database structure used to store user generated content and feed
 The Muse Open Source Application code was programmed by Glimworm IT BV and is available as an open source platform.  This Wiki describes a fork of this code which was adapted for use by Europeana by Glimworm IT BV.
 
 The documentaion consists of the following
-
+##Introduction to the app
+* [Application architecture] (wiki/Application-architecture)
+* [JSON data format used to drive the app content] (wiki/JSON-data-format-used-to-drive-the-app-content)
 ##The server side script
 * [Server-side-php-script](wiki/Server-side-php-script)
+##
+* [] ()
+* [] ()
+* [] ()
+
 
 <h2>Introduction to the app</h2>
 <ul>
