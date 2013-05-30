@@ -1,6 +1,7 @@
 ![](images/app architecture.jpg)
 
 The code is made using appcelerator's Titanium mobilesdk v2.1.4
+See Appcelerator : (http://www.appcelerator.com/platform/titanium-studio/)
 
 The code uses commonjs orgnization into modules
 
