@@ -19,6 +19,7 @@ The documentaion consists of the following
 </ul>
 
 <h2>The server side script</h2>
+(wiki/Server-side-php-script)
 <ul><li><strong><a href="wiki/Server-side-php-script">Server side php script</a></strong></li></ul>
 
 <h2>The source code of the app</h2>
