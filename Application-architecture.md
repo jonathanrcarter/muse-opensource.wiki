@@ -1,3 +1,5 @@
+![](images/app architecture.jpg)
+
 The code is made using appcelerator's Titanium mobilesdk v2.1.4
 
 The code uses commonjs orgnization into modules
