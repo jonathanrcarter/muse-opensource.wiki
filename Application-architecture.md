@@ -1,7 +1,6 @@
 ![](images/app architecture.jpg)
 
-The code is made using appcelerator's Titanium mobilesdk v2.1.4
-See Appcelerator : (http://www.appcelerator.com/platform/titanium-studio/)
+The code is made using appcelerator's Titanium mobilesdk v2.1.4 (http://www.appcelerator.com/platform/titanium-studio/)
 
 The code uses commonjs orgnization into modules
 
@@ -23,62 +22,3 @@ root
 
 ![](images/app layout - main structure.jpg)
 
-
-
-<h2>Search Window </h2>
-<pre>
-eleements
-self :: window (full screen window)
-topview :: view (40 pixel header)
-mainview :: view (where all the scrolling happens)
-mainview2 :: view
-mainviewL :: view (filter comes in from left)
-mainviewR :: view (filter comes in from right)
-tabL :: table (in the left mainview)
-tabR :: table (in the right mainview)
-
-subviewWrapperR :: scrollview (in mainview R - a scrollign window to hold the filter)
-subviewR :: view  (within subviewWrapperR)
-bb1 :: tabbedBar
-bb1help :: buttonbar
-bbb1 :: button
-topbar :: toolbar
-search :: textfield
-
-
-
-functions
-setPage
-getpage
-add_spinner
-refreshleftlist
-refreshleftlist2
-mainviewR_close
-mainviewR_open
-addSearchTerm
-tabRclickHandler
-tabRclick
-breadcrum_description
-refreshplaces
-refreshplaces2
-click
-bbselect_help
-bbselect
-search2
-callsearchfromotherplace
-redisplaySearchSetup
-working
-done
-redisplaySearch2
-redisplayPersonal2
-displayhelp
-close_displaySearchForce
-displaySearchForce
-addFeaturedArticles
-show_correct_navigation_arrows
-hide_correct_navigation_arrows
-navigation_arrow_right
-navigation_arrow_left
-
-
-</pre>
