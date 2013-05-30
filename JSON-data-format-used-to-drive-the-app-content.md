@@ -46,8 +46,8 @@ items = [
 
 <pre>
 
-RESULTS FOR A N INDIVIDUAL ITEM
-===============================
+ONE ITEM IN THE SEARCH
+======================
 
 {
     description = "";
@@ -67,6 +67,8 @@ RESULTS FOR A N INDIVIDUAL ITEM
 
 <pre>
 
+RESULTS FOR A N INDIVIDUAL ITEM
+===============================
 {
     data =     (
                 {
@@ -425,5 +427,4 @@ The above item is based on the europeana original as follows :
 }
 
 </pre>
-
 
