@@ -27,3 +27,5 @@ The documentaion consists of the following
 ##Using the code
 * [Instructions to use this code yourself](wiki/Instructions to use this code yourself)
 
+##Websites using muse
+* [affordablehomeinnovations] (http://www.affordablehomeinnovations.com/3d-wall-panels/)
